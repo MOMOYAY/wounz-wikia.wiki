@@ -1,1 +1,1 @@
-Welcome to the wounz-wikia wiki!
+Welcome to the Wounz Wiki Github Page!
